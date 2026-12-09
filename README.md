@@ -11,4 +11,9 @@ Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả
 - Các nút nhấn và công tắc để tương tác với hệ thống
 - Còi bíp và LED để báo hiệu
 
- Đã đầy đủ linh kiện, chỉ chờ biến trở số về để thực nghiệm lắp mạch chạy thử thôi 
+ Những kỹ năng và phần mềm sử dụng:
+ - Tra cứu datasheet linh kiện, từ đó tính toán các thông số
+ - Lập trình và kiểm thử một số chức năng quan trọng trên Proteus bằng ArduinoIDE (giai đoạn đầu)
+ - Lập trình thanh ghi với ESP-IDF (giai đoạn sau)
+ - Thiết kế mạch in PCB 2 lớp trên Altium
+ - Thiết kế phần thư viện linh kiện và phần vỏ 3D trên phần mềm FreeCAD
