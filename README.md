@@ -1,5 +1,5 @@
 # Mô tả dự án
-Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả năng điều chỉnh điện áp từ 0-12V với khả năng chịu được dòng điện tối đa 5A
+Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả năng điều chỉnh điện áp từ 0-12V với khả năng chịu được dòng điện tối đa 5A có tích hợp với điều khiển bằng phần mềm điện thoại.
 
 ## Linh kiện sử dụng
 - OLED SPI/ I2C: dùng để hiển thị thông số trên màn hình lớn
