@@ -16,4 +16,6 @@ Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả
  - Lập trình và kiểm thử một số chức năng quan trọng trên Proteus bằng ArduinoIDE (giai đoạn đầu)
  - Lập trình thanh ghi với ESP-IDF (giai đoạn sau)
  - Thiết kế mạch in PCB 2 lớp trên Altium
- - Thiết kế phần thư viện linh kiện và phần vỏ 3D trên phần mềm FreeCAD
+ - Thiết kế phần thư viện linh kiện 3D chưa có sẵn trên mạng bằng FreeCAD
+ - Thiết kế phần vỏ 3D trên phần mềm FreeCAD
+ - Viết báo cáo kĩ thuật đơn giản
