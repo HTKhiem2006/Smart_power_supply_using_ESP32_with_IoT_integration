@@ -1,5 +1,7 @@
 # Mô tả dự án
-Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả năng điều chỉnh điện áp từ 0-12V với khả năng chịu được dòng điện tối đa 5A có tích hợp với điều khiển bằng phần mềm điện thoại.
+Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả năng điều chỉnh điện áp từ 0-12V có khả năng điều khiển điện áp và theo dõi thông số trên điện thoại.
+
+quan sát sản phẩm:
 
 ## Linh kiện sử dụng
 - OLED SPI/ I2C: dùng để hiển thị thông số trên màn hình lớn
@@ -19,3 +21,15 @@ Tính toán và thiết kế một bộ nguồn cung cấp điện áp có khả
  - Thiết kế phần thư viện linh kiện 3D chưa có sẵn trên mạng bằng FreeCAD
  - Thiết kế phần vỏ 3D trên phần mềm FreeCAD
  - Viết báo cáo kĩ thuật đơn giản
+
+## Những vấn đề gặp phải và các khắc phục
+1. Khó khăn trong vấn đề mô phỏng trước khi chạy thực tế
+2. Khó khăn với cơ chế chuyển đổi khả năng điều khiển
+3. 
+
+
+
+
+
+
+
